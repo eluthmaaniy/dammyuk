@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="480" viewBox="0 0 1600 480" role="img" aria-label="Dammy Inc, Shopify Partner">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#1DBF73" stop-opacity="0.28"/>
+      <stop offset="0.12" stop-color="#0F5533" stop-opacity="0.2"/>
+      <stop offset="0.32" stop-color="#222325" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="480" fill="#222325"/>
+  <rect width="1600" height="480" fill="url(#fade)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2">
+    <rect x="1188" y="132" width="196" height="168" rx="8"/>
+    <path d="M1236 132v-18a50 50 0 0 1 100 0v18"/>
+    <path d="M1264 214h44M1264 238h28" stroke="#1DBF73" stroke-opacity="1"/>
+  </g>
+  <text x="96" y="196" fill="#1DBF73" font-family="DM Sans, Inter, sans-serif" font-size="18" font-weight="700" letter-spacing="3.2">SHOPIFY PARTNER</text>
+  <text x="96" y="268" fill="#ffffff" font-family="DM Sans, Inter, sans-serif" font-size="72" font-weight="700">Dammy Inc</text>
+  <text x="96" y="322" fill="#ffffff" fill-opacity="0.78" font-family="DM Sans, Inter, sans-serif" font-size="22" font-weight="500">Store development  ·  Google Shopping  ·  SEO  ·  Email</text>
+</svg>
