@@ -23,7 +23,6 @@ export const profile = {
 export const aboutParagraphs = [
   "Hi, I'm Dammy , a Shopify Partner expert with years of experience helping store owners achieve massive success. Whether you need any assistance with your store, or want to turn your Shopify store into a profitable asset, I'm here to help!",
   "When you work with me, you're not just getting a service, you’re getting someone who is truly invested in your growth. I work on strategies that reflect your store's unique essence, bringing in more visitors, more conversions, and more profits. Your success is my priority!",
-  'Contact me to get started!',
 ];
 
 export const buyerResults = [

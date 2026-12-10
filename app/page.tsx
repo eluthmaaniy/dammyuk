@@ -36,7 +36,7 @@ export default function HomePage() {
         </div>
         <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="btn-primary mt-6 inline-flex">
           <i className="ri-whatsapp-line text-lg leading-none" aria-hidden="true" />
-          Contact me
+          Contact me to get started
         </a>
       </section>
 
@@ -44,16 +44,16 @@ export default function HomePage() {
         <h2 id="partners-heading" className="section-eyebrow">
           Trusted partners
         </h2>
-        <ul className="mt-4 flex flex-wrap gap-2">
+        <ul className="mt-4 grid grid-cols-2 items-stretch gap-2 sm:grid-cols-3">
           {partners.map((partner) => (
             <li
               key={partner.name}
               className="flex items-center gap-2 rounded-lg border border-line bg-white px-2.5 py-1.5"
             >
-              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-heading text-sm text-white">
-                <i className={partner.icon} aria-hidden="true" />
+              <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-heading text-sm leading-none text-white">
+                <i className={`${partner.icon} leading-none`} aria-hidden="true" />
               </span>
-              <span className="text-xs font-semibold leading-tight text-heading">{partner.name}</span>
+              <span className="text-xs font-semibold leading-none text-heading">{partner.name}</span>
             </li>
           ))}
         </ul>
